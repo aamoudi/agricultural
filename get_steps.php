@@ -2,8 +2,11 @@
 // get_steps.php - Native PHP Endpoint
 header('Content-Type: application/json; charset=utf-8');
 
-// 1. الاتصال بقاعدة البيانات (استبدله بملف الـ Connection الخاص بمشروعك)
-$conn = new mysqli("localhost", "root", "root", "agricultural");
+// 1. الاتصال بقاعدة البيانات (ضع هنا اسم المستخدم وكلمة المرور وقاعدة البيانات الخاصة بالاستضافة)
+$conn = new mysqli("localhost", "username_plant_user", "Your_Strong_Password_Here", "username_ourplants");
+
+// 🔥 السطر الجوهري والحل السحري لفرض الترميز العربي ومنع ظهور علامات الاستفهام
+$conn->set_charset("utf8mb4");
 
 if (isset($_GET['method_cd'])) {
     $method_cd = $_GET['method_cd']; // تأمين المدخلات مطلوب حسب معاييرك الأمنية
@@ -24,7 +27,7 @@ if (isset($_GET['method_cd'])) {
         $steps[] = $row;
     }
 
-    // 3. إرجاع النتيجة للـ JavaScript
+    // 3. إرجاع النتيجة للـ JavaScript بدعم كامل ومباشر للغة العربية
     echo json_encode($steps, JSON_UNESCAPED_UNICODE);
 } else {
     echo json_encode([]);
