@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <linearGradient id="vibrantFruitGrad" x1="30%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde047" /> <stop offset="50%" stop-color="#ea580c" /> <stop offset="100%" stop-color="#991b1b" /> </linearGradient>
+
+    <linearGradient id="denseLeafGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#166534" />
+      <stop offset="80%" stop-color="#15803d" />
+      <stop offset="100%" stop-color="#22c55e" />
+    </linearGradient>
+
+    <linearGradient id="matureRootGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a16207" />
+      <stop offset="100%" stop-color="#451a03" />
+    </linearGradient>
+
+    <linearGradient id="layeredSoilGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4a2c11" />
+      <stop offset="40%" stop-color="#2d1a0a" />
+      <stop offset="100%" stop-color="#140b04" />
+    </linearGradient>
+  </defs>
+
+  <path d="M 5 74 C 30 72, 40 76, 50 74 C 65 72, 75 75, 95 73 L 95 98 L 5 98 Z" fill="url(#layeredSoilGrad)" />
+  <path d="M 5 74 C 30 72, 40 76, 50 74 C 65 72, 75 75, 95 73" fill="none" stroke="#5c3a21" stroke-width="1.5" stroke-linecap="round" />
+
+  <g id="mature-roots" fill="none" stroke="url(#matureRootGrad)" stroke-linecap="round">
+    <path d="M 50 86 Q 52 94, 49 98" stroke-width="1.6" />
+    <path d="M 50 88 Q 40 90, 32 89" stroke-width="1.2" />
+    <path d="M 32 89 Q 26 88, 22 92" stroke-width="0.8" opacity="0.7" />
+    <path d="M 50 90 Q 62 93, 72 90" stroke-width="1.2" />
+    <path d="M 72 90 Q 78 89, 82 93" stroke-width="0.8" opacity="0.7" />
+    <path d="M 47 92 Q 44 95, 41 98" stroke-width="0.9" />
+    <path d="M 53 93 Q 56 96, 58 98" stroke-width="0.9" />
+  </g>
+
+  <circle cx="50" cy="85" r="1.5" fill="#2d1a0a" opacity="0.5" />
+
+  <path d="M 50 74 Q 49 55, 50 32" fill="none" stroke="url(#denseLeafGrad)" stroke-width="3.5" stroke-linecap="round" />
+  <path d="M 49.5 54 Q 42 52, 35 56" fill="none" stroke="url(#denseLeafGrad)" stroke-width="2" stroke-linecap="round" />
+  <path d="M 50.2 46 Q 58 44, 66 48" fill="none" stroke="url(#denseLeafGrad)" stroke-width="2" stroke-linecap="round" />
+
+  <g transform="translate(34, 56) rotate(-40)"><path d="M 0 0 C -6 -3, -14 0, -16 6 C -10 8, -4 4, 0 0 Z" fill="url(#denseLeafGrad)" stroke="#166534" stroke-width="0.3" /></g>
+  <g transform="translate(66, 48) rotate(35)"><path d="M 0 0 C 6 -3, 14 0, 16 6 C 10 8, 4 4, 0 0 Z" fill="url(#denseLeafGrad)" stroke="#166534" stroke-width="0.3" /></g>
+  
+  <g transform="translate(49, 44) rotate(-15)"><path d="M 0 0 C -8 -4, -15 -2, -18 4 C -11 7, -4 4, 0 0 Z" fill="url(#denseLeafGrad)" /></g>
+  <g transform="translate(51, 40) rotate(20)"><path d="M 0 0 C 8 -4, 15 -2, 18 4 C 11 7, 4 4, 0 0 Z" fill="url(#denseLeafGrad)" /></g>
+  <g transform="translate(50, 32) rotate(-5)"><path d="M 0 0 C -4 -6, -8 -8, -9 -3 C -7 2, -2 2, 0 0 Z" fill="#22c55e" /></g>
+  <g transform="translate(50, 32) rotate(25)"><path d="M 0 0 C 4 -6, 8 -8, 9 -3 C 7 2, 2 2, 0 0 Z" fill="#22c55e" /></g>
+
+  <circle cx="34" cy="62" r="8" fill="#ea580c" opacity="0.12" filter="blur(3px)" />
+  <circle cx="67" cy="54" r="7" fill="#ea580c" opacity="0.12" filter="blur(3px)" />
+
+  <g id="fruit-left">
+    <path d="M 35 56 Q 34 59, 34 60" fill="none" stroke="#15803d" stroke-width="1" />
+    <circle cx="34" cy="64" r="4.5" fill="url(#vibrantFruitGrad)" stroke="#7c2d12" stroke-width="0.4" />
+    <ellipse cx="32.2" cy="62.2" rx="1" ry="1.4" fill="#ffffff" opacity="0.65" transform="rotate(-30 32.2 62.2)" />
+    <path d="M 34 59.5 C 32 58, 29 59, 29 60.5 C 31 60.5, 33 60, 34 59.5 Z" fill="#22c55e" />
+  </g>
+
+  <g id="fruit-right">
+    <path d="M 66 48 Q 67 51, 67 52" fill="none" stroke="#15803d" stroke-width="1" />
+    <circle cx="67" cy="56" r="4" fill="url(#vibrantFruitGrad)" stroke="#7c2d12" stroke-width="0.4" />
+    <ellipse cx="65.4" cy="54.4" rx="0.8" ry="1.2" fill="#ffffff" opacity="0.65" transform="rotate(-30 65.4 54.4)" />
+  </g>
+
+  <g id="fruit-top" transform="translate(53, 36)">
+    <circle cx="0" cy="0" r="1.8" fill="url(#vibrantFruitGrad)" />
+    <ellipse cx="-0.6" cy="-0.6" rx="0.4" ry="0.6" fill="#ffffff" opacity="0.5" />
+  </g>
+
+  <circle cx="24" cy="50" r="0.6" fill="#fde047" opacity="0.4" />
+  <circle cx="74" cy="40" r="0.8" fill="#4ade80" opacity="0.3" />
+  <circle cx="40" cy="30" r="0.5" fill="#fde047" opacity="0.5" />
+</svg>

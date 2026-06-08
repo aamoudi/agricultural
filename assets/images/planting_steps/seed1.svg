@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <linearGradient id="woodHandleGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#d69e2e" />
+      <stop offset="100%" stop-color="#744210" />
+    </linearGradient>
+    
+    <linearGradient id="metalBladeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a0aec0" />
+      <stop offset="50%" stop-color="#4a5568" />
+      <stop offset="100%" stop-color="#1a202c" />
+    </linearGradient>
+
+    <linearGradient id="vitalSeedGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fff099" />
+      <stop offset="100%" stop-color="#dd6b20" />
+    </linearGradient>
+
+    <linearGradient id="premiumSoilGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4a2c11" />
+      <stop offset="100%" stop-color="#1a1005" />
+    </linearGradient>
+  </defs>
+
+  <path d="M 5 82 C 28 80, 33 91, 50 91 C 67 91, 72 80, 95 82 L 95 98 L 5 98 Z" fill="url(#premiumSoilGrad)" />
+  <path d="M 5 82 C 28 80, 33 91, 50 91 C 67 91, 72 80, 95 82" fill="none" stroke="#5c3a21" stroke-width="2" stroke-linecap="round" />
+  
+  <circle cx="28" cy="86" r="1" fill="#1a1005" />
+  <circle cx="72" cy="85" r="1.2" fill="#5c3a21" />
+  <circle cx="42" cy="94" r="0.8" fill="#1a1005" />
+  <circle cx="60" cy="93" r="1" fill="#5c3a21" />
+
+  <g id="gardening-trowel" transform="translate(38, 38) rotate(35)">
+    <path d="M -35 -5 C -35 -5, -35 -10, -12 -6 L -12 0 C -35 4, -35 -5, -35 -5 Z" fill="url(#woodHandleGrad)" />
+    
+    <rect x="-12" y="-6" width="4" height="6" fill="#2d3748" rx="0.5" />
+    
+    <path d="M -8 -8 
+             C 2 -11, 12 -5, 20 6 
+             C 12 10, 0 8, -8 2 Z" 
+          fill="url(#metalBladeGrad)" 
+          stroke="#2d3748" 
+          stroke-width="0.5" />
+          
+    <path d="M -5 -3 Q 4 2, 12 6" fill="none" stroke="#ffffff" stroke-width="0.6" opacity="0.25" stroke-linecap="round" />
+  </g>
+
+  <g id="dynamic-seed" transform="translate(48, 58) rotate(12)">
+    <path d="M 0 -6 C -4 -6, -6 -1, 0 6 C 6 -1, 4 -6, 0 -6 Z" fill="url(#vitalSeedGrad)" stroke="#9c4221" stroke-width="0.8" />
+    <path d="M 0 -4 Q 1 1, -1 4" fill="none" stroke="#ffffff" stroke-width="0.8" stroke-linecap="round" opacity="0.85" />
+  </g>
+
+  <path d="M 47 66 L 48 76" fill="none" stroke="#fff099" stroke-width="1" stroke-dasharray="3 3" opacity="0.4" stroke-linecap="round" />
+  
+  <circle cx="48" cy="58" r="7" fill="#fff099" opacity="0.08" />
+
+  <circle cx="36" cy="74" r="0.8" fill="#4edf7c" opacity="0.4" />
+  <circle cx="54" cy="77" r="0.8" fill="#4edf7c" opacity="0.4" />
+</svg>

@@ -1,0 +1,844 @@
+/* ==========================================================================
+   OurPlants - Premium High-Contrast Dark Theme (المظهر الداكن الفاخر)
+   ========================================================================== */
+
+:root {
+    /* 🎨 ألوان الخلفيات الداكنة العميقة والملكية */
+    --bg-color: #08090a;
+    /* أسود ملكي خالص وعميق للموقع */
+    --card-bg: #111317;
+    /* رمادي داكن مطفأ للبطاقات والصناديق */
+    --header-bg: #0b0c0e;
+    /* خلفية الهيدر العلوي */
+    --input-bg: #16191d;
+    /* خلفية حقول الإدخال والفلاتر */
+
+    /* 📝 نصوص ساطعة عالية التباين والوضوح للقراءة */
+    --text-main: #ffffff;
+    /* النص الأساسي أبيض ناصع */
+    --text-muted: #8a9095;
+    /* النص الثانوي رمادي ناعم مريح */
+
+    /* 🌟 الألوان التراثية المتناغمة بامتياز مع الخلفية السوداء */
+    --matte-gold: #c5a059;
+    /* الذهبي المطفي الفاخر */
+    --matte-gold-hover: #e5c17d;
+    /* ذهبي مشرق متوهج عند تمرير الفأرة */
+    --royal-burgundy: #54121c;
+    /* العنابي الداكن لشارات الفاكهة */
+    --heritage-green: #1a3a24;
+    /* الأخضر الزيتوني لشارات الخضار */
+
+    --border-color: rgba(197, 160, 89, 0.08);
+    /* إطارات ناعمة بلمحة ذهبية شفافة */
+}
+
+/* التنسيقات العامة للموقع */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Cairo', 'Segoe UI', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    /* الزخرفة الهندسية الأندلسية بلون ذهبي خافت وشفاف جداً كعلامة مائية تناسب الظلام */
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60' viewBox='0 0 60 60'%3E%3Cpath d='M30 0 L60 30 L30 60 L0 30 Z M30 10 L50 30 L30 50 L10 30 Z' fill='none' stroke='%23c5a059' stroke-width='0.5' stroke-opacity='0.02'/%3E%3Ccircle cx='30' cy='30' r='5' fill='none' stroke='%23c5a059' stroke-width='0.5' stroke-opacity='0.02'/%3E%3C/svg%3E");
+}
+
+main {
+    margin-top: 90px;
+    padding: 30px 5%;
+    min-height: 80vh;
+}
+
+/* ==========================================================================
+   الهيدر العلوي ونظام القوائم والتنقل
+   ========================================================================== */
+header {
+    background-color: var(--header-bg);
+    border-bottom: 1px solid var(--border-color);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-svg {
+    transition: transform 0.4s ease;
+}
+
+.logo-area:hover .logo-svg {
+    transform: rotate(-15deg) scale(1.05);
+}
+
+.site-name {
+    font-size: 24px;
+    font-weight: 800;
+    color: var(--matte-gold);
+    display: inline-block;
+    direction: ltr;
+    unicode-bidi: embed;
+}
+
+.site-name span {
+    color: #ffffff;
+    font-weight: 300;
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+nav a {
+    color: var(--text-main);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 8px 16px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+/* حل مشكلة تحول الخط للأسود عند التمرير في الهيدر */
+nav a:hover {
+    color: var(--matte-gold) !important;
+    background: transparent !important;
+}
+
+.login-btn {
+    border: 1px solid var(--matte-gold);
+    color: var(--matte-gold);
+}
+
+.login-btn:hover {
+    background-color: var(--matte-gold) !important;
+    color: #08090a !important;
+    /* نص داكن واضح فوق زر الذهب المصمت عند التمرير */
+    border-color: var(--matte-gold) !important;
+}
+
+/* ==========================================================================
+   قسم الترحيب والمقدمة (Hero Section)
+   ========================================================================== */
+.hero-section {
+    text-align: center;
+    background: linear-gradient(145deg, #111317, #16191d);
+    border: 1px solid var(--border-color);
+    border-top: 4px solid var(--matte-gold);
+    border-radius: 12px;
+    padding: 40px 30px;
+    margin-bottom: 35px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.hero-title {
+    font-size: 32px;
+    font-weight: 800;
+    color: var(--text-main);
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.hero-title span {
+    color: var(--matte-gold);
+}
+
+.hero-desc {
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--text-muted);
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* ==========================================================================
+   صندوق الفلاتر والبحث في الوضع الداكن
+   ========================================================================== */
+.filter-section {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 35px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.filter-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    align-items: flex-end;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.filter-group label {
+    font-size: 14px;
+    color: var(--text-muted);
+    font-weight: bold;
+}
+
+.filter-input,
+.filter-select {
+    background-color: var(--input-bg);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 6px;
+    padding: 12px;
+    color: var(--text-main);
+    font-size: 14px;
+    outline: none;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+.filter-input:focus,
+.filter-select:focus {
+    border-color: var(--matte-gold);
+    box-shadow: 0 0 0 3px rgba(197, 160, 89, 0.15);
+}
+
+.checkbox-container {
+    display: flex;
+    gap: 15px;
+    background-color: var(--input-bg);
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    flex-wrap: wrap;
+    min-height: 46px;
+    align-items: center;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    cursor: pointer;
+    color: var(--text-main);
+}
+
+.checkbox-label input {
+    accent-color: var(--matte-gold);
+    width: 16px;
+    height: 16px;
+}
+
+.filter-actions {
+    display: flex;
+    gap: 10px;
+    grid-column: 1 / -1;
+    justify-content: flex-end;
+    margin-top: 10px;
+}
+
+.btn-filter {
+    padding: 12px 30px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    transition: 0.3s;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.btn-submit {
+    background-color: var(--matte-gold);
+    color: #08090a;
+}
+
+.btn-submit:hover {
+    background-color: var(--matte-gold-hover);
+}
+
+.btn-reset {
+    background-color: #242830;
+    color: #b0b3b8;
+    text-align: center;
+}
+
+.btn-reset:hover {
+    background-color: #2d323c;
+    color: var(--text-main);
+}
+
+/* ==========================================================================
+   شبكة عرض النباتات (تم الحفاظ التام والكامل على أبعاد وشكل الصور الخاصة بك)
+   ========================================================================== */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.plant-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.plant-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--matte-gold);
+    box-shadow: 0 12px 30px rgba(197, 160, 89, 0.15);
+}
+
+/* 🛑 تم تثبيت وحماية أبعاد الهيكل المفضل لديك لصور البطاقة بالكامل هنا 🛑 */
+.card-img-container {
+    width: 100%;
+    height: 200px;
+    /* الارتفاع الأصلي المفضل لديك */
+    background-color: #000000;
+    position: relative;
+}
+
+.card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* تم الحفاظ عليها تماماً لتملأ الصندوق كما طلبت */
+    transition: 0.5s;
+}
+
+.type-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    padding: 6px 14px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: bold;
+    color: #fff;
+    letter-spacing: 0.5px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.card-content {
+    padding: 20px 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex-grow: 1;
+}
+
+.plant-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-bottom: 5px;
+}
+
+.info-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+    padding-bottom: 8px;
+}
+
+.info-label {
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.info-value {
+    color: var(--text-main);
+    font-weight: 600;
+}
+
+/* 🛠️ الأزرار جنبًا إلى جنب مع الاحتفاظ بفخامة تنسيق الألوان */
+.card-actions {
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    padding: 12px 16px 16px 16px;
+    border-top: none;
+}
+
+/* زر عرض التفاصيل (الرئيسي المصمت بالذهب الفاخر والنص الداكن لشدة التباين) */
+.action-btn.view-details-btn {
+    flex: 1;
+    background: linear-gradient(135deg, var(--matte-gold), #a38144);
+    color: #08090a;
+    border: none;
+    padding: 9px 4px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 12px;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.action-btn.view-details-btn:hover {
+    background: var(--matte-gold-hover);
+    box-shadow: 0 4px 12px rgba(197, 160, 89, 0.3);
+}
+
+/* زر عرض طريقة الزراعة (الثانوي المفرغ الأنيق) */
+.action-btn.view-method-btn {
+    flex: 1;
+    background: transparent;
+    color: var(--matte-gold);
+    border: 1px solid rgba(197, 160, 89, 0.3);
+    padding: 9px 4px;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 12px;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.action-btn.view-method-btn:hover {
+    background: rgba(197, 160, 89, 0.05);
+    border-color: var(--matte-gold);
+    color: #ffffff;
+}
+
+/* ==========================================================================
+   📌 الـ Pagination السفلي (حل مشكلة اللون الأسود الداكن نهائياً وسحقها)
+   ========================================================================== */
+.pagination-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin-top: 50px;
+}
+
+/* التنسيق الافتراضي في الوضع الداكن للأرقام */
+.page-link {
+    background-color: var(--card-bg) !important;
+    color: var(--text-main) !important;
+    border: 1px solid var(--border-color) !important;
+    padding: 10px 16px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.2s ease-in-out;
+}
+
+/* الحل الجذري: عند وضع الفأرة يتحول بالكامل للذهبي وينقلب النص للأسود الواضح جداً */
+.page-link:hover {
+    background-color: var(--matte-gold) !important;
+    color: #08090a !important;
+    /* فرض نص داكن يمنع الاختفاء بصرياً */
+    border-color: var(--matte-gold) !important;
+    box-shadow: 0 0 12px rgba(197, 160, 89, 0.2);
+}
+
+/* تلوين الصفحة النشطة حالياً */
+.page-link.active {
+    background-color: var(--matte-gold) !important;
+    border-color: var(--matte-gold) !important;
+    color: #08090a !important;
+    font-weight: bold;
+}
+
+.page-link.disabled {
+    color: #4b4f56 !important;
+    border-color: rgba(255, 255, 255, 0.03) !important;
+    background-color: #16191d !important;
+    pointer-events: none;
+}
+
+.no-results {
+    text-align: center;
+    padding: 50px 0;
+    color: var(--text-muted);
+    font-size: 18px;
+    grid-column: 1 / -1;
+}
+
+/* ==========================================================================
+   الصندوق المنبثق للتفاصيل (Modal)
+   ========================================================================== */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(5px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    pointer-events: none;
+    transition: 0.3s;
+    z-index: 2000;
+}
+
+.modal-overlay.active {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+.modal-container {
+    background-color: var(--card-bg);
+    border: 1px solid var(--border-color);
+    width: 90%;
+    max-width: 650px;
+    max-height: 85vh;
+    border-radius: 15px;
+    overflow-y: auto;
+    position: relative;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+}
+
+.close-modal {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    background: none;
+    border: none;
+    color: var(--text-main);
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.modal-body {
+    padding: 30px;
+}
+
+.modal-img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.modal-title {
+    font-size: 26px;
+    margin-bottom: 15px;
+    color: var(--matte-gold);
+}
+
+.modal-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.modal-notes {
+    background: #16191d;
+    padding: 15px;
+    border-radius: 8px;
+    border-right: 4px solid var(--matte-gold);
+    margin-top: 15px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--text-main);
+}
+
+/* ==========================================================================
+   الفوتر ونموذج الاتصال وزر الإرسال المطور
+   ========================================================================== */
+footer {
+    background-color: #0b0c0e;
+    border-top: 1px solid var(--border-color);
+    padding: 40px 5% 20px 5%;
+    margin-top: 60px;
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.footer-desc {
+    font-size: 15px;
+    line-height: 1.8;
+    color: var(--text-muted);
+}
+
+.contact-section {
+    width: 100%;
+    max-width: 500px;
+    margin-top: 20px;
+}
+
+.contact-section h4 {
+    margin-bottom: 15px;
+    color: var(--text-main);
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    background-color: var(--input-bg);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 6px;
+    color: var(--text-main);
+    margin-bottom: 10px;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--matte-gold);
+}
+
+/* 🛠️ زر "إرسال الآن" الفاخر بنظام الحركة المنسجمة في الوضع الداكن */
+.submit-btn {
+    background: transparent;
+    color: var(--matte-gold);
+    border: 2px solid var(--matte-gold);
+    /* إطار ذهبي ثابت واضح بسماكة 2 بكسل */
+    padding: 10px 40px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 14px;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto 0 auto;
+
+    /* الحركة الانسيابية المتكاملة والخروج الناعم */
+    transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+    position: relative;
+    overflow: hidden;
+}
+
+/* تأثير التمرير: ملء المربع بالذهب الكامل وتحويل النص للأسود الملكي العالي التباين */
+.submit-btn:hover {
+    background: var(--matte-gold) !important;
+    color: #08090a !important;
+    box-shadow: 0 4px 15px rgba(197, 160, 89, 0.3);
+    transform: translateY(-2px);
+}
+
+.submit-btn:active {
+    transform: translateY(0);
+}
+
+.developer-signature {
+    width: 100%;
+    border-top: 1px solid rgba(255, 255, 255, 0.03);
+    margin-top: 30px;
+    padding-top: 20px;
+    text-align: center;
+    font-size: 13px;
+    color: var(--text-muted);
+    letter-spacing: 0.5px;
+    font-weight: 500;
+}
+
+.developer-signature span {
+    color: var(--matte-gold);
+    font-weight: bold;
+}
+
+/* ==========================================================================
+   تنسيقات الرسم التوضيحي لخطوات الزراعة (Planting Stepper)
+   ========================================================================== */
+
+.modal-title span {
+    color: var(--matte-gold);
+    font-weight: 800;
+}
+
+.planting-steps-container {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    /* تحكم دقيق بالمسافات عبر العقد الحركية */
+}
+
+/* هيكل الخطوة الزمني */
+.step-timeline-item {
+    display: flex;
+    gap: 20px;
+    opacity: 0;
+    transform: translateY(15px);
+    animation: fadeInStep 0.5s ease forwards;
+}
+
+/* العقدة المرئية (الدوائر والخطوط الموصلة) */
+.step-visual-node {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 40px;
+}
+
+/* الدائرة الرقمية الذهبية */
+.step-circle {
+    width: 36px;
+    height: 36px;
+    background-color: var(--card-bg);
+    border: 2px solid var(--matte-gold);
+    color: var(--matte-gold);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    font-size: 14px;
+    box-shadow: 0 0 10px rgba(197, 160, 89, 0.1);
+    z-index: 2;
+    transition: all 0.3s ease;
+}
+
+.step-timeline-item:hover .step-circle {
+    background-color: var(--matte-gold);
+    color: #08090a;
+    box-shadow: 0 0 15px rgba(197, 160, 89, 0.4);
+}
+
+/* الخط الممتد بين الخطوات */
+.step-line {
+    width: 2px;
+    flex-grow: 1;
+    background: linear-gradient(to bottom, var(--matte-gold), rgba(197, 160, 89, 0.1));
+    margin: 5px 0;
+    z-index: 1;
+}
+
+/* صندوق محتوى الخطوة الشبيه بالبطاقات الفاخرة */
+.step-content-box {
+    background-color: var(--input-bg);
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    border-right: 3px solid var(--matte-gold);
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    flex-grow: 1;
+    transition: all 0.3s ease;
+}
+
+.step-timeline-item:hover .step-content-box {
+    background-color: var(--card-bg);
+    border-color: rgba(197, 160, 89, 0.2);
+    transform: translateX(-5px);
+    /* حركة انزياح خفيفة لإشعار المستخدم بالتفاعل */
+}
+
+.step-content-box h4 {
+    color: white;
+    font-size: 14px;
+    margin-bottom: 5px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.step-content-box p {
+    color: var(--text-main);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* أنيميشن الدخول التتابعي الفخم */
+@keyframes fadeInStep {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* استجابة الهواتف الذكية */
+@media (max-width: 480px) {
+    .step-timeline-item {
+        gap: 12px;
+    }
+
+    .step-content-box {
+        padding: 12px 15px;
+    }
+}
+
+.step-header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.step-svg-wrapper {
+    width: 55px;
+    height: 55px;
+    background: rgb(255, 255, 255);
+    border: 1px solid rgba(245, 158, 11, 0.2);
+    /* لمسة ذهبية خفيفة للهيكل */
+    border-radius: 8px;
+    padding: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.step-svg-wrapper img,
+.step-svg-wrapper svg {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+/* ستايل مؤشر التحميل */
+.modal-loader {
+    text-align: center;
+    padding: 30px;
+    color: #a3a3a3;
+}
+
+.spinner {
+    border: 3px solid rgba(255, 255, 255, 0.1);
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    border-left-color: #ea580c;
+    /* برتقالي حيوي متناسق مع الثمار */
+    animation: spin 1s linear infinite;
+    margin: 0 auto 15px;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}

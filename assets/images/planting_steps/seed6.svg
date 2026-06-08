@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <linearGradient id="harvestFruitGrad" x1="30%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde047" />
+      <stop offset="50%" stop-color="#ea580c" />
+      <stop offset="100%" stop-color="#991b1b" />
+    </linearGradient>
+
+    <linearGradient id="basketGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b45309" />
+      <stop offset="50%" stop-color="#78350f" />
+      <stop offset="100%" stop-color="#451a03" />
+    </linearGradient>
+
+    <linearGradient id="denseLeafGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stroke-color="#166534" stop-color="#166534" />
+      <stop offset="80%" stop-color="#15803d" />
+      <stop offset="100%" stop-color="#22c55e" />
+    </linearGradient>
+
+    <linearGradient id="matureRootGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a16207" />
+      <stop offset="100%" stop-color="#451a03" />
+    </linearGradient>
+
+    <linearGradient id="layeredSoilGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4a2c11" />
+      <stop offset="40%" stop-color="#2d1a0a" />
+      <stop offset="100%" stop-color="#140b04" />
+    </linearGradient>
+  </defs>
+
+  <path d="M 5 74 C 30 72, 40 76, 50 74 C 65 72, 75 75, 95 73 L 95 98 L 5 98 Z" fill="url(#layeredSoilGrad)" />
+  <path d="M 5 74 C 30 72, 40 76, 50 74 C 65 72, 75 75, 95 73" fill="none" stroke="#5c3a21" stroke-width="1.5" stroke-linecap="round" />
+
+  <g id="stable-roots" fill="none" stroke="url(#matureRootGrad)" stroke-linecap="round" opacity="0.9">
+    <path d="M 50 86 Q 52 94, 49 98" stroke-width="1.6" />
+    <path d="M 50 88 Q 40 90, 32 89" stroke-width="1.2" />
+    <path d="M 32 89 Q 26 88, 22 92" stroke-width="0.8" opacity="0.7" />
+    <path d="M 50 90 Q 62 93, 72 90" stroke-width="1.2" />
+    <path d="M 72 90 Q 78 89, 82 93" stroke-width="0.8" opacity="0.7" />
+    <path d="M 47 92 Q 44 95, 41 98" stroke-width="0.9" />
+    <path d="M 53 93 Q 56 96, 58 98" stroke-width="0.9" />
+  </g>
+
+  <g id="parent-tree">
+    <path d="M 50 74 Q 49 55, 50 32" fill="none" stroke="url(#denseLeafGrad)" stroke-width="3.5" stroke-linecap="round" />
+    <path d="M 49.5 54 Q 42 52, 35 56" fill="none" stroke="url(#denseLeafGrad)" stroke-width="2" stroke-linecap="round" />
+    <path d="M 50.2 46 Q 58 44, 66 48" fill="none" stroke="url(#denseLeafGrad)" stroke-width="2" stroke-linecap="round" />
+
+    <g transform="translate(34, 56) rotate(-40)"><path d="M 0 0 C -6 -3, -14 0, -16 6 C -10 8, -4 4, 0 0 Z" fill="url(#denseLeafGrad)" stroke="#166534" stroke-width="0.3" /></g>
+    <g transform="translate(66, 48) rotate(35)"><path d="M 0 0 C 6 -3, 14 0, 16 6 C 10 8, 4 4, 0 0 Z" fill="url(#denseLeafGrad)" stroke="#166534" stroke-width="0.3" /></g>
+    <g transform="translate(49, 44) rotate(-15)"><path d="M 0 0 C -8 -4, -15 -2, -18 4 C -11 7, -4 4, 0 0 Z" fill="url(#denseLeafGrad)" /></g>
+    <g transform="translate(51, 40) rotate(20)"><path d="M 0 0 C 8 -4, 15 -2, 18 4 C 11 7, 4 4, 0 0 Z" fill="url(#denseLeafGrad)" /></g>
+    <g transform="translate(50, 32) rotate(-5)"><path d="M 0 0 C -4 -6, -8 -8, -9 -3 C -7 2, -2 2, 0 0 Z" fill="#22c55e" /></g>
+    <g transform="translate(50, 32) rotate(25)"><path d="M 0 0 C 4 -6, 8 -8, 9 -3 C 7 2, 2 2, 0 0 Z" fill="#22c55e" /></g>
+
+    <g id="remaining-fruit-right">
+      <path d="M 66 48 Q 67 51, 67 52" fill="none" stroke="#15803d" stroke-width="0.8" />
+      <circle cx="67" cy="56" r="3.8" fill="url(#harvestFruitGrad)" stroke="#7c2d12" stroke-width="0.4" />
+      <ellipse cx="65.5" cy="54.5" rx="0.7" ry="1.1" fill="#ffffff" opacity="0.6" transform="rotate(-30 65.5 54.5)" />
+    </g>
+    <circle cx="53" cy="36" r="1.5" fill="url(#harvestFruitGrad)" />
+  </g>
+
+  <g id="harvest-basket-group" transform="translate(24, 74)">
+    <ellipse cx="0" cy="-6" rx="12" ry="7" fill="#ea580c" opacity="0.15" filter="blur(3px)" />
+
+    <path d="M -9 -10 C -9 -21, 9 -21, 9 -10" fill="none" stroke="url(#basketGrad)" stroke-width="1.8" stroke-linecap="round" />
+    <path d="M -9 -10 C -9 -21, 9 -21, 9 -10" fill="none" stroke="#b45309" stroke-width="0.6" stroke-dasharray="2 2" stroke-linecap="round" />
+
+    <circle cx="-4" cy="-10" r="3.5" fill="url(#harvestFruitGrad)" stroke="#7c2d12" stroke-width="0.3" />
+    <ellipse cx="-5.5" cy="-11.5" rx="0.7" ry="1.1" fill="#ffffff" opacity="0.6" transform="rotate(-30 -5.5 -11.5)" />
+    
+    <circle cx="4" cy="-10" r="3.5" fill="url(#harvestFruitGrad)" stroke="#7c2d12" stroke-width="0.3" />
+    <ellipse cx="2.5" cy="-11.5" rx="0.7" ry="1.1" fill="#ffffff" opacity="0.6" transform="rotate(-30 2.5 -11.5)" />
+    
+    <g id="top-basket-fruit">
+      <circle cx="0" cy="-13" r="4" fill="url(#harvestFruitGrad)" stroke="#7c2d12" stroke-width="0.4" />
+      <ellipse cx="-1.5" cy="-14.5" rx="0.8" ry="1.2" fill="#ffffff" opacity="0.7" transform="rotate(-30 -1.5 -14.5)" />
+      <path d="M 0 -17 C -2 -18.5, -5 -18, -5 -16.5 C -3 -16.5, -1 -16, 0 -17 Z" fill="#22c55e" />
+    </g>
+
+    <path d="M -7 0 L 7 0 L 10 -10 L -10 -10 Z" fill="url(#basketGrad)" stroke="#451a03" stroke-width="0.5" />
+    
+    <path d="M -9 -7 L 9 -7 M -8 -4 L 8 -4 M -7 -1 L 7 -1" fill="none" stroke="#451a03" stroke-width="0.6" opacity="0.6" />
+    <path d="M -6 -10 L -4 0 M -2 -10 L -1 0 M 2 -10 L 1 0 M 6 -10 L 4 0" fill="none" stroke="#1c0700" stroke-width="0.5" opacity="0.4" />
+    <rect x="-11" y="-11.5" width="22" height="2.2" rx="1" fill="url(#basketGrad)" stroke="#451a03" stroke-width="0.4" />
+  </g>
+
+  <circle cx="24" cy="52" r="0.8" fill="#fde047" opacity="0.6" />
+  <circle cx="14" cy="64" r="0.5" fill="#fde047" opacity="0.4" />
+  <circle cx="38" cy="48" r="0.6" fill="#4ade80" opacity="0.4" />
+  <circle cx="76" cy="62" r="0.7" fill="#fde047" opacity="0.5" />
+  <circle cx="52" cy="26" r="0.5" fill="#fde047" opacity="0.6" />
+</svg>
